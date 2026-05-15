@@ -1,0 +1,30 @@
+{
+    "valeria": {
+        "nombre_completo": "Valeria Lopez",
+        "direccion": "Desconocida - Probablemente Zona Sur",
+        "ocupacion": "Estudiante Filosofia - Moza en Café Martinez (Caballito)",
+        "vulnerabilidades": "Hermano Menor \"Sebastian\" 14 años - Mejor Amigo \"Simon\" 23 años",
+        "imagen_ruta": "FotoPrueba.jpg",
+        "estado": "Monitoreo Activo"
+    },
+    "simon": {
+        "nombre_completo": "Simon Jaime Lopez",
+        "telefono": "+54 9 011 8976 8709",
+        "ip": "",
+        "direccion": "Desconocida",
+        "ocupacion": "Estudiante de 2do Año - Escuela Secundaria ESBA Flores .  Entrena en Escuela de Football chacarita",
+        "vulnerabilidades": "Vuelve de Solo por avenida Jose de Mayo a las 21:30",
+        "imagen_ruta": "IMG-20250828-WA0024.jpg",
+        "estado": "RASTREO ACTIVO"
+    },
+    "ariel": {
+        "nombre_completo": "Ariel David Martin",
+        "telefono": "+54 011 6939 9733",
+        "ip": "192.168.0.10",
+        "direccion": "Estados Unidos 371 PB D",
+        "ocupacion": "Programador Home Office -  entrena en el GYM OnFit (Esmeralda 100)",
+        "vulnerabilidades": "Camina por pasaje pedrano a las 22:30 - solitario",
+        "imagen_ruta": "IMG-20250828-WA0029.jpg",
+        "estado": "RASTREO ACTIVO"
+    }
+}
